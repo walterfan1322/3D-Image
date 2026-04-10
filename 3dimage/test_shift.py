@@ -4,7 +4,7 @@ import numpy as np
 from stack_to_3D_with_correlation import shift_with_padding
 
 # === Step 1: Load one of your slices ===
-img_path = r"C:\Users\walter\OneDrive\桌面\中興碩士\計畫\3dimage\Cys-06_w1X-light-390-18 EM582-75\Cys-06_w1X-light-390-18 EM582-7502.tif"
+img_path = os.environ.get("TEST_IMAGE_PATH", "sample_data/Cys-06_w1X-light-390-18 EM582-7502.tif")
 img = tiff.imread(img_path)
 print("Original shape:", img.shape)
 

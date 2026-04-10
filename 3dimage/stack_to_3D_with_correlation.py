@@ -29,7 +29,7 @@ import tifffile as tiff
 # --------------------------
 # Defaults
 # --------------------------
-DEFAULT_INPUT_DIR = r"C:\Users\walter\OneDrive\桌面\中興碩士\計畫\3dimage\Cys-21_w2X-light-513-17 EM594 LP"
+DEFAULT_INPUT_DIR = ""
 DEFAULT_OUTPUT = None  # if None, derive from input folder name
 
 

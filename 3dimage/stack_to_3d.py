@@ -8,7 +8,7 @@ import tifffile as tiff
 
 # ========== 使用者可在此設定預設路徑（不想每次打參數時，可直接改這兩行） ==========
 # 輸入資料夾（放多張 .tif 切片）
-DEFAULT_INPUT_DIR = r"c:\Users\walter\OneDrive\桌面\中興碩士\計畫\3dimage\Cys-06_w2X-light-476-35 EM594 LP"
+DEFAULT_INPUT_DIR = ""
 # 輸出 3D multi-page TIFF（含完整檔名，留空字串則自動以資料夾名加 _stack.tif）
 DEFAULT_OUTPUT = ""
 # ======================================================================================
