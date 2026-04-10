@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# 3D models & large binaries
+*.obj
+*.stl
+*.ply
+*.glb
+*.gltf
+
+# Data files
+*.zip
+*.tar.gz
+*.tif
+*.tiff
+*.ims
+
+# Images (generated)
+*.png
+*.jpg
+*.jpeg
+
+# Git LFS
+lfs/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

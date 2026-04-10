@@ -1,0 +1,38 @@
+
+name: ChannelsDecoder
+d_latent: 1024
+latent_ctx: 1024
+params_proj:
+  init_scale: 1.0
+  learned_scale: 0.0625
+  name: channels
+  use_ln: true
+renderer:
+  name: NeRSTFRenderer
+  grid_size: 128
+  n_coarse_samples: 64
+  n_fine_samples: 128
+  nerstf:
+    activation: swish
+    d_hidden: 256
+    density_activation: relu
+    init_scale: 0.25
+    initial_density_bias: 0.1
+    insert_direction_at: 4
+    meta_bias: false
+    meta_parameters: true
+    n_hidden_layers: 6
+    n_meta_layers: 4
+    name: MLPNeRSTFModel
+    posenc_version: nerf
+    separate_coarse_channels: true
+    separate_nerf_channels: true
+    trainable_meta: false
+  separate_shared_samples: true
+  void:
+    name: VoidNeRFModel
+    background: [0, 0, 0]
+  volume:
+    name: BoundingBoxVolume
+    bbox_min: [-1.0, -1.0, -1.0]
+    bbox_max: [1.0, 1.0, 1.0]

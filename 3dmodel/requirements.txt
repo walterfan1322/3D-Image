@@ -1,0 +1,17 @@
+# 基本依賴
+numpy==1.24.3
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+
+# 圖像處理
+Pillow==10.0.0
+opencv-python==4.8.0.74
+rembg==2.0.50
+
+# 3D處理
+trimesh==3.22.4
+imageio==2.31.1
+
+# Shap-E
+shapE==0.3.0
